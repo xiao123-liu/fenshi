@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f6f8fc">
+    <meta name="description" content="使用真实 A 股历史分时与日 K 走势进行盲训、复盘和收益统计。">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="股票训练器">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/icon-192.png">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
+    <link rel="stylesheet" href="./styles.css">
+    <title>分时 K 线股票训练器</title>
+  </head>
+  <body>
+    <div id="app" aria-live="polite">
+      <div class="boot-screen">
+        <div class="brand-mark">K</div>
+        <p>正在载入真实历史行情…</p>
+      </div>
+    </div>
+    <div id="toast-root" class="toast-root" aria-live="assertive"></div>
+    <input id="backup-file" type="file" accept="application/json,.json" hidden>
+    <noscript>请启用 JavaScript 后使用训练器。</noscript>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
